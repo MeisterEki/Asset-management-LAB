@@ -1,2 +1,16 @@
-# Asset-management-LAB
-This is gonna be a tool for asset management in CPP
+# Asset Management LAB
+
+A command-line IT asset management program written in C++.
+
+## Features
+
+- Add devices
+- Display inventory
+- Search by asset ID
+- Update device status
+- Save data to CSV
+
+## Build
+
+```bash
+g++ main.cpp Device.cpp -o inventory
